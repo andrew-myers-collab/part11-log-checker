@@ -1,0 +1,2 @@
+# Keep sample CSV bytes the same on every OS (a test compares them with the generator output).
+*.csv -text
